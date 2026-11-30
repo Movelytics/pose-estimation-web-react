@@ -1,10 +1,10 @@
 # Changelog
 
-## [0.4.0] — 2026-12-01
+## [0.3.9] — 2026-12-01
 
 ### Changed
 
-- Depends on `@pose-tracker/pose-estimation-web@0.4.0`, which adds the optional pose model PoseTrackerNet (`model: 'posetrackernet'`, 39 keypoints; `'posetrackernet-ultra'` for the larger size). MoveNet stays the default; nothing changes for apps that do not select it.
+- Depends on `@pose-tracker/pose-estimation-web@0.3.9`, which adds the optional pose model PoseTrackerNet (`model: 'posetrackernet'`, 39 keypoints; `'posetrackernet-ultra'` for the larger size). MoveNet stays the default; nothing changes for apps that do not select it.
 
 ## [0.3.8] — 2026-10-16
 

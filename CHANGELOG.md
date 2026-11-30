@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.4.0] — 2026-12-01
+
+### Changed
+
+- Depends on `@pose-tracker/pose-estimation-web@0.4.0`, which adds the optional pose model PoseTrackerNet (`model: 'posetrackernet'`, 39 keypoints; `'posetrackernet-ultra'` for the larger size). MoveNet stays the default; nothing changes for apps that do not select it.
+
+## [0.3.8] — 2026-10-16
+
+### Changed
+
+- Depends on `@pose-tracker/pose-estimation-web@0.3.8`.
+
+### Documented
+
+- Several exercises in one tracking call: call `startExercise` again from `usePoseTracker` while `PoseCamera` stays mounted. Same call, placement and counter restart. Unmounting `PoseCamera` or `stop()` / `start()` counts a new call. No API change.
+
 ## [0.3.7] — 2026-10-09
 
 ### Changed

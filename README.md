@@ -40,6 +40,18 @@ export function App() {
 }
 ```
 
+## Several exercises, one call
+
+A tracking call is counted once, on `camera_start` when the camera opens. `startExercise` never counts again. To chain exercises in the same call, keep the camera open and call it again:
+
+```ts
+startExercise('squat');
+// later, while PoseCamera stays mounted:
+startExercise('plank'); // placement + counter restart, no new call
+```
+
+Unmounting `PoseCamera`, `stop()` then `start()`, or any new camera open ends the session; the next exercise counts as a new call. Optional pattern, no API change. Docs: https://docs.posetracker.com/reference/features-plans#what-counts-as-one-tracking-call
+
 ## External frames (your camera, our data)
 
 Full guide: https://docs.posetracker.com/external-frames

@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.10] — 2026-12-04
+
+### Changed
+
+- Depends on `@pose-tracker/pose-estimation-web@0.3.10` (PoseTrackerNet: smoothing that follows moving joints more closely).
+
 ## [0.3.9] — 2026-12-01
 
 ### Changed
